@@ -1,0 +1,127 @@
+{
+  "project_name": "Nexuswave Media & Consulting Website",
+  "brand": {
+    "name": "Nexuswave",
+    "tagline": "Connecting Media, Technology & Impact",
+    "personality": [
+      "professional",
+      "innovative",
+      "trustworthy",
+      "modern",
+      "corporate"
+    ]
+  },
+  "color_scheme": {
+    "primary": "#003CFF",
+    "secondary": "#00D4FF",
+    "dark": "#0A1B3D",
+    "background": "#F8FBFF",
+    "text": "#1A1A1A",
+    "accent": "#E6ECFF"
+  },
+  "typography": {
+    "font_family": "Poppins",
+    "headings": {
+      "weight": "600-700",
+      "style": "clean, bold, modern"
+    },
+    "body_text": {
+      "weight": "400",
+      "style": "clear and readable"
+    }
+  },
+  "layout": {
+    "type": "modern corporate consulting layout",
+    "responsive": true,
+    "devices": ["mobile", "tablet", "desktop"],
+    "max_width": "1200px",
+    "spacing": "generous whitespace"
+  },
+  "navigation": {
+    "style": "sticky header",
+    "desktop": "horizontal menu",
+    "mobile": "hamburger menu with slide-down animation",
+    "links": ["Home", "About", "Services", "Projects", "Contact"]
+  },
+  "sections": [
+    {
+      "name": "Hero",
+      "style": "full-width slider",
+      "background": "blue gradient",
+      "elements": [
+        "bold headline",
+        "supporting subheadline",
+        "call-to-action buttons"
+      ],
+      "animations": ["fade-in", "slide-up"]
+    },
+    {
+      "name": "Trust Indicators",
+      "style": "statistics counters",
+      "content": ["projects delivered", "clients served", "years of experience"]
+    },
+    {
+      "name": "About",
+      "style": "two-column layout",
+      "content": ["company overview", "vision", "mission"],
+      "animations": ["fade-left", "fade-right"]
+    },
+    {
+      "name": "Services",
+      "style": "card grid layout",
+      "cards": [
+        "Media Production",
+        "Event & Technical Solutions",
+        "Consulting & Strategy",
+        "Studio Setup & Training",
+        "Digital Marketing",
+        "Media Monitoring"
+      ],
+      "interactions": ["hover elevation", "soft shadow"]
+    },
+    {
+      "name": "Process",
+      "style": "step-based layout",
+      "steps": ["Discover", "Design", "Deliver", "Support"]
+    },
+    {
+      "name": "Projects",
+      "style": "image/content slider",
+      "animations": ["slide-in"],
+      "content_type": "portfolio highlights"
+    },
+    {
+      "name": "Testimonials",
+      "style": "carousel",
+      "tone": "professional and trust-building"
+    },
+    {
+      "name": "Contact",
+      "style": "clean form layout",
+      "features": [
+        "email form submission",
+        "clear call-to-action"
+      ]
+    }
+  ],
+  "interactive_elements": {
+    "animations": "smooth scroll and fade effects",
+    "sliders": ["hero slider", "projects slider", "testimonials slider"],
+    "buttons": "rounded with hover transitions"
+  },
+  "utilities": {
+    "whatsapp_chat": {
+      "enabled": true,
+      "position": "bottom-right floating button"
+    }
+  },
+  "footer": {
+    "style": "dark professional footer",
+    "content": [
+      "company name",
+      "short description",
+      "copyright notice"
+    ]
+  },
+  "overall_feel": "premium, corporate, investor-ready, client-focused"
+}
